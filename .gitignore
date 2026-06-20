@@ -1,0 +1,12 @@
+# Dataset (download separately - see README)
+LoanData.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
